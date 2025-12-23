@@ -24,7 +24,15 @@ export const Navigation = () => {
             aria-hidden
             className="h-3.5 w-3.5 rounded-full border border-white/20 bg-white/10 shadow-[0_0_0_1px_rgba(0,0,0,0.25),0_6px_18px_rgba(0,0,0,0.45)]"
           />
-          <span className="text-white/75 text-sm tracking-wide">LOGO</span>
+          <span className="text-white/75 text-sm tracking-wide">
+            Portfolio project by{' '}
+            <a 
+              href="mailto:lazarevnikita260@gmail.com" 
+              className="hover:text-white transition-colors underline underline-offset-2"
+            >
+              lazarevnikita260@gmail.com
+            </a>
+          </span>
         </div>
 
         {/* Desktop Navigation */}
